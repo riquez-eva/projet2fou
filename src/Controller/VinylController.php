@@ -15,7 +15,7 @@ final class VinylController extends AbstractController
     }
 
     #[Route('/browse/{truc}')]
-    public function browse(string $truc = null):Response
+    public function browse($truc=null):Response
     {
         if($truc){
             $title = 'Genre: '. ucwords(str_replace('-', ' ', $truc));
