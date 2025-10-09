@@ -19,7 +19,7 @@ final class VinylController extends AbstractController
                 ['song' => 'On Bended Knee', 'artist' => 'Boyz II Men'],
                 ['song' => 'Fantasy', 'artist' => 'Mariah Carey'],
             ];
-
+                //dump($tracks);
        return $this->render('vinyl/index.html.twig',
     [
         'controller_name' => 'La boss',
